@@ -15,7 +15,7 @@ import { AICostGuardConfig } from './types';
  *
  * @example
  * ```typescript
- * import { createClient } from '@crediblearena/ai-costguard';
+ * import { createClient } from '@ai-cost-guard/sdk';
  *
  * const monitor = createClient({
  *   apiKey: 'acg_live_your_key_here',

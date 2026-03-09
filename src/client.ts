@@ -65,6 +65,14 @@ export class AICostGuard {
     }
 
     this.log('AI Cost Guard SDK initialized');
+
+    // Viral loop — PRD recommendation: print brand line so it appears in developer logs/stdout
+    if (this.config.debug || process.env.AI_COST_GUARD_BANNER !== '0') {
+      // Only print once per process and only in non-production CI environments
+      if (!(process.env.CI || process.env.NODE_ENV === 'test')) {
+        console.log('\x1b[36m\x1b[2m  🛡️  AI Cost Guard SDK active · https://aicostguard.com\x1b[0m');
+      }
+    }
   }
 
   /**

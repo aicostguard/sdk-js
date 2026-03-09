@@ -1,7 +1,7 @@
 {
-  "name": "@crediblearena/ai-costguard",
-  "version": "1.0.0",
-  "description": "Track, monitor, and optimize your AI/LLM API costs across OpenAI, Anthropic, Google Gemini, Cohere, Mistral, and 50+ models. Real-time cost tracking with automatic token counting, budget alerts, and cost optimization insights.",
+  "name": "@ai-cost-guard/sdk",
+  "version": "1.0.2",
+  "description": "Monitor every LLM API call and never get surprised by your AI bill again. Real-time cost tracking for OpenAI, Anthropic, Google Gemini, Cohere, Mistral, and 50+ models.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "exports": {
@@ -10,7 +10,10 @@
       "require": "./dist/index.js"
     }
   },
-  "files": ["dist", "README.md"],
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
@@ -53,18 +56,18 @@
     "usage-tracking",
     "billing"
   ],
-  "author": "AI Cost Guard <sdk@aicostguard.com>",
+  "author": "aicostguard",
   "license": "MIT",
   "homepage": "https://aicostguard.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/crediblearena/ai-cost-guard"
+    "url": "https://github.com/aicostguard/sdk-js"
   },
   "bugs": {
-    "url": "https://github.com/crediblearena/ai-cost-guard/issues"
+    "url": "https://github.com/aicostguard/sdk-js/issues"
   },
   "engines": {
-    "node": ">=16.0.0"
+    "node": ">=18.0.0"
   },
   "devDependencies": {
     "typescript": "^5.7.0",
