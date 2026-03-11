@@ -12,6 +12,11 @@ sends it to your dashboard so you can see everything in one place.
 [![TypeScript](https://img.shields.io/badge/TypeScript-Ready-blue?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+<p align="center">
+  🌐 <a href="https://aicostguard.com"><strong>AI Cost Guard Dashboard</strong></a> &nbsp;·&nbsp;
+  ⭐ <strong>Star this repo if you find it useful!</strong>
+</p>
+
 ---
 
 ## What Does This Do?
@@ -411,6 +416,27 @@ Add the `SIGTERM` / `SIGINT` handlers shown in the "Graceful Shutdown" section a
 
 ---
 
+## 📸 Dashboard Preview
+
+<p align="center">
+  <img src="https://aicostguard.com/dashboard/1.png" alt="AI Cost Guard — Main Dashboard" width="48%" />
+  &nbsp;
+  <img src="https://aicostguard.com/dashboard/4.png" alt="AI Cost Guard — Cost Analytics" width="48%" />
+</p>
+<p align="center">
+  <img src="https://aicostguard.com/dashboard/5.png" alt="AI Cost Guard — AI Intelligence" width="48%" />
+  &nbsp;
+  <img src="https://aicostguard.com/dashboard/6.png" alt="AI Cost Guard — Budget Alerts" width="48%" />
+</p>
+
+<p align="center">
+  <a href="https://aicostguard.com"><strong>🌐 Try the live dashboard →</strong></a>
+</p>
+
+---
+
 ## License
 
 MIT (c) AI Cost Guard — https://aicostguard.com
+
+<p align="center">⭐ If this project helps you, <strong>give it a star</strong> — it helps others discover it too!</p>
